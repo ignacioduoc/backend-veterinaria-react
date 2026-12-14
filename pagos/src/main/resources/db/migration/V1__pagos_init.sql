@@ -1,0 +1,10 @@
+CREATE TABLE pagos (
+    id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    codigo VARCHAR(20) NOT NULL UNIQUE,
+    cita_id BIGINT NOT NULL UNIQUE,
+    metodo VARCHAR(20) NOT NULL,
+    monto BIGINT NOT NULL,
+    estado VARCHAR(20) NOT NULL,
+    ultimos4 VARCHAR(4),
+    fecha DATETIME(6) NOT NULL
+);

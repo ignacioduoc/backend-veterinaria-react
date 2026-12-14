@@ -27,4 +27,6 @@ public class Cita {
 
     @Column(nullable = false)
     private LocalDateTime fecha;
+    
+  
 }
